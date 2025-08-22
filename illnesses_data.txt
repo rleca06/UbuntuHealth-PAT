@@ -1,0 +1,4 @@
+1, Influenza (Flu), Fever, chills, muscle aches, cough, congestion., Get an annual flu vaccine. Wash hands regularly., Rest, fluids, over-the-counter medication., C:\UbuntuHealth\pdfs\influenza_info.pdf
+2, Hypertension (High Blood Pressure), Often no symptoms. Severe can cause headaches, shortness of breath., Exercise regularly, eat a low-salt diet, maintain a healthy weight., Medication (ACE inhibitors, diuretics), lifestyle changes., C:\UbuntuHealth\pdfs\hypertension_info.pdf
+3, Diabetes Type 2, Increased thirst, frequent urination, hunger, fatigue., Maintain a healthy weight, eat well, exercise regularly., Blood sugar monitoring, medication (metformin), insulin therapy., C:\UbuntuHealth\pdfs\diabetes_info.pdf
+4, Asthma, Wheezing, shortness of breath, chest tightness, coughing., Identify and avoid triggers. Get allergy shots if needed., Inhalers (bronchodilators, corticosteroids)., C:\UbuntuHealth\pdfs\asthma_info.pdf

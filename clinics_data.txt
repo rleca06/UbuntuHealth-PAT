@@ -1,0 +1,4 @@
+1, Brakpan Community Clinic, 123 Main St, Brakpan, 011 123 4567, Mon-Fri, 8:00-16:30, Public, 1
+2, Gauteng Diabetes Centre, 45 Med Plaza, Sandton, 011 555 7890, Mon-Sat, 7:30-17:00, Private, 3
+3, Johannesburg Central Hospital, 1 Hospital Rd, Johannesburg, 011 777 1011, 24/7, Public, 2
+4, Respiratory Wellness Clinic, 22 Lung Ave, Randburg, 011 444 2222, Mon-Fri, 9:00-15:00, Private, 4
